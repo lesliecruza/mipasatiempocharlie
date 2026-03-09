@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasión Culinaria: Leslie & Jazmín</title>
+    <style>
+        /* Estilos generales */
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; margin: 0; background-color: #fff9f0; color: #4e342e; }
+        
+        /* 1. Estructura Semántica: Header */
+        header { background: linear-gradient(135deg, #e67e22, #d35400); color: white; text-align: center; padding: 3rem 1rem; }
+        
+        /* 1. Estructura Semántica: Main */
+        main { max-width: 900px; margin: 20px auto; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+        
+        h2 { color: #e67e22; border-bottom: 2px solid #f39c12; padding-bottom: 10px; }
+        
+        /* Imagen solicitada */
+        .hero-img { width: 100%; height: 350px; object-fit: cover; border-radius: 12px; margin-bottom: 20px; }
+
+        /* Botones de enlace */
+        .button-group { text-align: center; margin-bottom: 40px; }
+        .btn { 
+            display: inline-block; 
+            padding: 15px 30px; 
+            margin: 10px;
+            color: white; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-size: 1.1rem; 
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .btn-welcome { background-color: #d35400; }
+        .btn-welcome:hover { background-color: #e67e22; transform: translateY(-3px); }
+        
+        .btn-cook { background-color: #c0392b; }
+        .btn-cook:hover { background-color: #e74c3c; transform: translateY(-3px); }
+
+        /* 2. Una Tabla detallada */
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin: 25px 0; }
+        th, td { border: 1px solid #fed7aa; padding: 12px; text-align: left; }
+        th { background-color: #f39c12; color: white; }
+        tr:nth-child(even) { background-color: #fffbf5; }
+
+        /* 3. Un Video Incrustado (iframe) */
+        .video-box { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; margin: 25px 0; }
+        .video-box iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+
+        /* 1. Estructura Semántica: Footer */
+        footer { background-color: #3e2723; color: #efebe9; text-align: center; padding: 2rem; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Arte en la Cocina</h1>
+        <p>Un espacio compartido por Leslie y Jazmín</p>
+    </header>
+
+    <main>
+        <section class="button-group">
+            <h2>¡Explora nuestro contenido!</h2>
+            <a href="https://www.instagram.com/reel/DVqwHX8gOrR/?igsh=cWR3a2hhdjJiNWk1" target="_blank" class="btn btn-welcome">
+                ✨ ¡Bienvenido! ✨
+            </a>
+            <a href="https://youtu.be/A7txIx9cowM" target="_blank" class="btn btn-cook">
+                👨‍🍳 Ver Video de Cocina 🍳
+            </a>
+        </section>
+
+        <section>
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80" alt="Cocina profesional" class="hero-img">
+            <p>Leslie y Jazmín compartimos una visión: la cocina es el lugar donde la ciencia se encuentra con el corazón. Aquí te mostramos lo que hemos aprendido en nuestro camino culinario.</p>
+        </section>
+
+        <section class="table-container">
+            <h2>10 Secretos de la Cocina Profesional</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Concepto</th>
+                        <th>Importancia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Reacción de Maillard</td><td>Crea el color café y el sabor profundo en las carnes.</td></tr>
+                    <tr><td>2</td><td>Mise en place</td><td>La organización es el 90% del éxito en una receta.</td></tr>
+                    <tr><td>3</td><td>Desglasado</td><td>Recuperar los jugos del fondo del sartén para salsas increíbles.</td></tr>
+                    <tr><td>4</td><td>Blanqueado</td><td>Mantiene el color vibrante y la textura de los vegetales.</td></tr>
+                    <tr><td>5</td><td>Umami</td><td>Conocer el quinto sabor mejora cualquier platillo.</td></tr>
+                    <tr><td>6</td><td>Punto de Humo</td><td>Saber cuándo un aceite se vuelve tóxico al cocinar.</td></tr>
+                    <tr><td>7</td><td>Reposo</td><td>Fundamental para que la carne no pierda sus jugos al cortarla.</td></tr>
+                    <tr><td>8</td><td>Sazonado en capas</td><td>Poner sal poco a poco durante toda la cocción.</td></tr>
+                    <tr><td>9</td><td>Cuchillo afilado</td><td>Evita accidentes y permite cortes precisos.</td></tr>
+                    <tr><td>10</td><td>Emulsión</td><td>La técnica para que el aceite y el agua se unan perfectamente.</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Nuestra Inspiración en Video</h2>
+            <div class="video-box">
+                <iframe src="https://www.youtube.com/embed/A7txIx9cowM" title="Gordon Ramsay Cooking" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto realizado por <strong>Leslie & Jazmín</strong> &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
